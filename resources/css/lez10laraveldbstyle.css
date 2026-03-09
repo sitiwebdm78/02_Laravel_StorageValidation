@@ -1,0 +1,34 @@
+/* STYLE LEZIONE 10 LARAVEL DATABASE */
+
+:root{
+    --wht: rgb(244, 244, 244);
+    --blk: rgb(0, 0, 0);
+}
+
+/* CLASSI COLORE TESTO */
+
+    .txtblk{
+        color: var(--blk);
+    }
+
+/* CLASSI COLORE TESTO */
+    .bgblk{
+        background-color: var(--blk);
+    }
+
+
+.header{
+    display: flex;
+    align-items: center;
+    height: 40vh;
+    background-color: chocolate;
+}
+
+.input-group {
+    display: flex !important;
+    justify-content: center !important;
+}
+
+.input-group .form-control {
+    max-width: 200px; /* Regola questa larghezza come preferisci */
+}
